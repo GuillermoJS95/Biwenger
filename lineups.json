@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T16:11:49.959Z",
+  "actualizado": "2026-12-30T15:51:08.732Z",
   "players": {
     "tenaglia": {
       "prob": "95%",
@@ -205,12 +205,32 @@
       "prob": "0%",
       "teamId": 1
     },
-    "m llorente": {
+    "oblak": {
+      "prob": "95%",
+      "teamId": 2
+    },
+    "alvarez": {
+      "prob": "60%",
+      "teamId": 2
+    },
+    "jonathan david": {
+      "prob": "50%",
+      "teamId": 2
+    },
+    "giuliano": {
       "prob": "90%",
       "teamId": 2
     },
-    "oblak": {
-      "prob": "95%",
+    "kangin lee": {
+      "prob": "70%",
+      "teamId": 2
+    },
+    "cardoso": {
+      "prob": "0%",
+      "teamId": 17
+    },
+    "barrios": {
+      "prob": "80%",
       "teamId": 2
     },
     "romero": {
@@ -229,36 +249,12 @@
       "prob": "90%",
       "teamId": 2
     },
-    "giuliano": {
+    "m llorente": {
       "prob": "90%",
       "teamId": 2
     },
     "koke": {
       "prob": "70%",
-      "teamId": 2
-    },
-    "cardoso": {
-      "prob": "0%",
-      "teamId": 17
-    },
-    "barrios": {
-      "prob": "80%",
-      "teamId": 2
-    },
-    "alvarez": {
-      "prob": "60%",
-      "teamId": 2
-    },
-    "jonathan david": {
-      "prob": "50%",
-      "teamId": 2
-    },
-    "kangin lee": {
-      "prob": "70%",
-      "teamId": 2
-    },
-    "hjulmand": {
-      "prob": "30%",
       "teamId": 2
     },
     "le normand": {
@@ -273,7 +269,15 @@
       "prob": "30%",
       "teamId": 87
     },
+    "hjulmand": {
+      "prob": "20%",
+      "teamId": 2
+    },
     "mendoza": {
+      "prob": "10%",
+      "teamId": 2
+    },
+    "lookman": {
       "prob": "10%",
       "teamId": 2
     },
@@ -285,10 +289,6 @@
       "prob": "5%",
       "teamId": 2
     },
-    "lookman": {
-      "prob": "0%",
-      "teamId": 2
-    },
     "vargas": {
       "prob": "80%",
       "teamId": 17
@@ -296,6 +296,10 @@
     "sorloth": {
       "prob": "0%",
       "teamId": 2
+    },
+    "raphinha": {
+      "prob": "95%",
+      "teamId": 3
     },
     "joan garcia": {
       "prob": "50%",
@@ -305,8 +309,40 @@
       "prob": "50%",
       "teamId": 3
     },
-    "kounde": {
+    "yamal": {
       "prob": "70%",
+      "teamId": 3
+    },
+    "gordon": {
+      "prob": "60%",
+      "teamId": 3
+    },
+    "adeyemi": {
+      "prob": "50%",
+      "teamId": 3
+    },
+    "fermin": {
+      "prob": "60%",
+      "teamId": 3
+    },
+    "olmo": {
+      "prob": "50%",
+      "teamId": 3
+    },
+    "pedri": {
+      "prob": "90%",
+      "teamId": 3
+    },
+    "rodri": {
+      "prob": "90%",
+      "teamId": 3
+    },
+    "cubarsi": {
+      "prob": "90%",
+      "teamId": 3
+    },
+    "eric garcia": {
+      "prob": "90%",
       "teamId": 3
     },
     "cancelo": {
@@ -321,53 +357,17 @@
       "prob": "30%",
       "teamId": 3
     },
-    "eric garcia": {
-      "prob": "90%",
-      "teamId": 3
-    },
-    "cubarsi": {
-      "prob": "90%",
-      "teamId": 3
-    },
-    "rodri": {
-      "prob": "90%",
-      "teamId": 3
-    },
-    "pedri": {
-      "prob": "90%",
-      "teamId": 3
-    },
-    "fermin": {
-      "prob": "60%",
-      "teamId": 3
-    },
-    "olmo": {
-      "prob": "50%",
-      "teamId": 3
-    },
-    "gordon": {
-      "prob": "60%",
-      "teamId": 3
-    },
-    "adeyemi": {
-      "prob": "50%",
-      "teamId": 3
-    },
-    "yamal": {
+    "kounde": {
       "prob": "70%",
-      "teamId": 3
-    },
-    "raphinha": {
-      "prob": "95%",
-      "teamId": 3
-    },
-    "gavi": {
-      "prob": "20%",
       "teamId": 3
     },
     "bernal": {
       "prob": "20%",
       "teamId": 87
+    },
+    "gavi": {
+      "prob": "20%",
+      "teamId": 3
     },
     "gabriel jesus": {
       "prob": "15%",
@@ -377,15 +377,7 @@
       "prob": "10%",
       "teamId": 3
     },
-    "f de jong": {
-      "prob": "10%",
-      "teamId": 3
-    },
     "abdelkarim": {
-      "prob": "0%",
-      "teamId": 3
-    },
-    "a christensen": {
       "prob": "0%",
       "teamId": 3
     },
@@ -393,7 +385,15 @@
       "prob": "0%",
       "teamId": 3
     },
+    "a christensen": {
+      "prob": "0%",
+      "teamId": 3
+    },
     "martin": {
+      "prob": "0%",
+      "teamId": 3
+    },
+    "f de jong": {
       "prob": "0%",
       "teamId": 3
     },
@@ -481,6 +481,10 @@
       "prob": "5%",
       "teamId": 87
     },
+    "lo celso": {
+      "prob": "0%",
+      "teamId": 87
+    },
     "losada": {
       "prob": "0%",
       "teamId": 87
@@ -493,33 +497,9 @@
       "prob": "0%",
       "teamId": 87
     },
-    "lo celso": {
-      "prob": "0%",
-      "teamId": 87
-    },
     "antony": {
       "prob": "0%",
       "teamId": 87
-    },
-    "javi rodriguez": {
-      "prob": "80%",
-      "teamId": 5
-    },
-    "lago": {
-      "prob": "70%",
-      "teamId": 5
-    },
-    "hugo alvarez": {
-      "prob": "70%",
-      "teamId": 5
-    },
-    "radu": {
-      "prob": "95%",
-      "teamId": 5
-    },
-    "m alonso": {
-      "prob": "90%",
-      "teamId": 5
     },
     "rueda": {
       "prob": "60%",
@@ -529,12 +509,36 @@
       "prob": "60%",
       "teamId": 5
     },
-    "galan": {
+    "radu": {
+      "prob": "95%",
+      "teamId": 5
+    },
+    "duran": {
+      "prob": "50%",
+      "teamId": 5
+    },
+    "swedberg": {
+      "prob": "30%",
+      "teamId": 5
+    },
+    "arcos": {
+      "prob": "30%",
+      "teamId": 5
+    },
+    "hugo alvarez": {
+      "prob": "70%",
+      "teamId": 5
+    },
+    "jutgla": {
       "prob": "50%",
       "teamId": 5
     },
     "moriba": {
       "prob": "80%",
+      "teamId": 5
+    },
+    "galan": {
+      "prob": "50%",
       "teamId": 5
     },
     "roman": {
@@ -549,20 +553,16 @@
       "prob": "30%",
       "teamId": 5
     },
-    "jutgla": {
-      "prob": "50%",
+    "javi rodriguez": {
+      "prob": "80%",
       "teamId": 5
     },
-    "duran": {
-      "prob": "50%",
+    "m alonso": {
+      "prob": "90%",
       "teamId": 5
     },
-    "swedberg": {
-      "prob": "30%",
-      "teamId": 5
-    },
-    "arcos": {
-      "prob": "30%",
+    "lago": {
+      "prob": "80%",
       "teamId": 5
     },
     "antanon": {
@@ -589,10 +589,6 @@
       "prob": "10%",
       "teamId": 5
     },
-    "starfelt": {
-      "prob": "10%",
-      "teamId": 5
-    },
     "iglesias": {
       "prob": "95%",
       "teamId": 17
@@ -606,6 +602,10 @@
       "teamId": 5
     },
     "ivan villar": {
+      "prob": "0%",
+      "teamId": 5
+    },
+    "starfelt": {
       "prob": "0%",
       "teamId": 5
     },
@@ -873,15 +873,15 @@
       "prob": "70%",
       "teamId": 7
     },
-    "hinojo": {
-      "prob": "60%",
-      "teamId": 7
-    },
     "bauza": {
-      "prob": "30%",
+      "prob": "50%",
       "teamId": 7
     },
-    "dolan": {
+    "hinojo": {
+      "prob": "50%",
+      "teamId": 7
+    },
+    "urko": {
       "prob": "30%",
       "teamId": 7
     },
@@ -901,11 +901,11 @@
       "prob": "40%",
       "teamId": 7
     },
-    "marcos": {
+    "dolan": {
       "prob": "30%",
       "teamId": 7
     },
-    "urko": {
+    "marcos": {
       "prob": "30%",
       "teamId": 7
     },
@@ -1462,26 +1462,18 @@
       "teamId": 812
     },
     "audero": {
-      "prob": "70%",
-      "teamId": 70
-    },
-    "ratiu": {
       "prob": "90%",
       "teamId": 70
     },
-    "lejeune": {
-      "prob": "50%",
+    "camello": {
+      "prob": "80%",
       "teamId": 70
     },
-    "mujaid": {
-      "prob": "50%",
-      "teamId": 70
-    },
-    "unai lopez": {
+    "de frutos": {
       "prob": "90%",
       "teamId": 70
     },
-    "pedrosa": {
+    "alvaro garcia": {
       "prob": "80%",
       "teamId": 70
     },
@@ -1489,7 +1481,7 @@
       "prob": "80%",
       "teamId": 70
     },
-    "pathe ciss": {
+    "unai lopez": {
       "prob": "90%",
       "teamId": 70
     },
@@ -1505,20 +1497,24 @@
       "prob": "40%",
       "teamId": 70
     },
-    "de frutos": {
+    "lejeune": {
+      "prob": "50%",
+      "teamId": 70
+    },
+    "mujaid": {
+      "prob": "50%",
+      "teamId": 70
+    },
+    "pathe ciss": {
       "prob": "90%",
       "teamId": 70
     },
-    "camello": {
+    "pedrosa": {
       "prob": "80%",
       "teamId": 70
     },
-    "alvaro garcia": {
-      "prob": "80%",
-      "teamId": 70
-    },
-    "batalla": {
-      "prob": "30%",
+    "ratiu": {
+      "prob": "90%",
       "teamId": 70
     },
     "nteka": {
@@ -1546,6 +1542,10 @@
       "teamId": 70
     },
     "kumbulla": {
+      "prob": "10%",
+      "teamId": 70
+    },
+    "batalla": {
       "prob": "10%",
       "teamId": 70
     },
@@ -1757,11 +1757,11 @@
       "prob": "10%",
       "teamId": 13
     },
-    "barrenetxea": {
+    "odriozola": {
       "prob": "0%",
       "teamId": 13
     },
-    "odriozola": {
+    "barrenetxea": {
       "prob": "0%",
       "teamId": 13
     },
@@ -1853,27 +1853,35 @@
       "prob": "95%",
       "teamId": 18
     },
+    "sadiq": {
+      "prob": "60%",
+      "teamId": 18
+    },
+    "duro": {
+      "prob": "40%",
+      "teamId": 18
+    },
+    "rioja": {
+      "prob": "60%",
+      "teamId": 18
+    },
+    "akhomach": {
+      "prob": "30%",
+      "teamId": 18
+    },
+    "danjuma": {
+      "prob": "50%",
+      "teamId": 18
+    },
+    "raba": {
+      "prob": "30%",
+      "teamId": 18
+    },
     "javi guerra": {
       "prob": "90%",
       "teamId": 18
     },
-    "arnau": {
-      "prob": "50%",
-      "teamId": 18
-    },
-    "maffeo": {
-      "prob": "50%",
-      "teamId": 18
-    },
-    "gaya": {
-      "prob": "90%",
-      "teamId": 18
-    },
-    "copete": {
-      "prob": "70%",
-      "teamId": 18
-    },
-    "tarrega": {
+    "guido": {
       "prob": "90%",
       "teamId": 18
     },
@@ -1885,32 +1893,24 @@
       "prob": "50%",
       "teamId": 18
     },
-    "guido": {
+    "tarrega": {
       "prob": "90%",
       "teamId": 18
     },
-    "danjuma": {
+    "copete": {
+      "prob": "70%",
+      "teamId": 18
+    },
+    "gaya": {
+      "prob": "90%",
+      "teamId": 18
+    },
+    "arnau": {
       "prob": "50%",
       "teamId": 18
     },
-    "raba": {
-      "prob": "30%",
-      "teamId": 18
-    },
-    "rioja": {
+    "maffeo": {
       "prob": "50%",
-      "teamId": 18
-    },
-    "akhomach": {
-      "prob": "0%",
-      "teamId": 19
-    },
-    "sadiq": {
-      "prob": "60%",
-      "teamId": 18
-    },
-    "duro": {
-      "prob": "40%",
       "teamId": 18
     },
     "de haas": {
@@ -1945,10 +1945,6 @@
       "prob": "0%",
       "teamId": 18
     },
-    "sato": {
-      "prob": "0%",
-      "teamId": 18
-    },
     "rivero": {
       "prob": "0%",
       "teamId": 18
@@ -1965,20 +1961,28 @@
       "prob": "0%",
       "teamId": 18
     },
-    "freeman": {
+    "luiz junior": {
       "prob": "70%",
       "teamId": 19
     },
-    "s cardona": {
-      "prob": "60%",
-      "teamId": 19
-    },
-    "oluwaseyi": {
-      "prob": "50%",
-      "teamId": 19
-    },
-    "logan costa": {
+    "mikautadze": {
       "prob": "90%",
+      "teamId": 19
+    },
+    "pepe": {
+      "prob": "70%",
+      "teamId": 19
+    },
+    "moleiro": {
+      "prob": "80%",
+      "teamId": 19
+    },
+    "pape gueye": {
+      "prob": "90%",
+      "teamId": 19
+    },
+    "carlos macia": {
+      "prob": "80%",
       "teamId": 19
     },
     "mourino": {
@@ -1989,27 +1993,19 @@
       "prob": "50%",
       "teamId": 19
     },
-    "carlos macia": {
-      "prob": "80%",
-      "teamId": 19
-    },
-    "pape gueye": {
+    "logan costa": {
       "prob": "90%",
       "teamId": 19
     },
-    "moleiro": {
-      "prob": "80%",
+    "s cardona": {
+      "prob": "60%",
       "teamId": 19
     },
-    "pepe": {
-      "prob": "70%",
+    "oluwaseyi": {
+      "prob": "50%",
       "teamId": 19
     },
-    "mikautadze": {
-      "prob": "90%",
-      "teamId": 19
-    },
-    "luiz junior": {
+    "freeman": {
       "prob": "70%",
       "teamId": 19
     },
